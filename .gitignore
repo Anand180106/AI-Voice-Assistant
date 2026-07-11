@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+credentials.json
+token.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Vector database
+db/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Audio files
+*.wav
